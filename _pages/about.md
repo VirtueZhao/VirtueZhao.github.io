@@ -82,12 +82,6 @@ Postdoctoral Research Fellow,<br>
 </dl>
 </section>
 
-<h2 style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Invited Talks</h2>
-
-<ul style="margin:.5rem 0;padding-left:1.2rem;">
-<li style="margin:.15rem 0;">&ldquo;From Domain Generalization to Embodied Intelligence&rdquo; &mdash; School of Computer and Information Technology, Shanxi University, 2026</li>
-</ul>
-
 <h2 style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Teaching</h2>
 
 <ul style="margin:.5rem 0;padding-left:1.2rem;">
