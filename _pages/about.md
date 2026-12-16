@@ -58,31 +58,6 @@ Postdoctoral Research Fellow,<br>
 </div>
 
 <style>
-  #academic-service { scroll-margin-top: 5rem; }
-  #academic-service .dz-service { align-items: start; column-gap: 1.6rem; }
-  #academic-service dd { margin: 0; }
-  @media (max-width: 640px) {
-    #academic-service dd { margin-bottom: .55rem; }
-  }
-</style>
-
-<section id="academic-service" aria-labelledby="service-heading">
-<h2 id="service-heading" style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Academic Service</h2>
-<dl class="dz-service">
-<dt class="dz-svc-label">Conference Reviewer</dt>
-<dd class="dz-svc-body">NeurIPS, ICLR, AAAI, IJCAI, ACM MM</dd>
-<dt class="dz-svc-label">Journal Reviewer</dt>
-<dd class="dz-svc-body" style="padding-bottom:.35rem;"><em>IEEE Transactions on Information Forensics and Security (TIFS)</em><br><em>Artificial Intelligence Review</em></dd>
-<dt class="dz-svc-label">Organising Committee Member</dt>
-<dd class="dz-svc-body">AAAI 2026 Workshop on AI for Environmental Science (AI4ES)</dd>
-<dt class="dz-svc-label">Session Chair</dt>
-<dd class="dz-svc-body">IJCAI 2025</dd>
-<dt class="dz-svc-label">Doctoral Symposium Chair</dt>
-<dd class="dz-svc-body">AusDM 2023</dd>
-</dl>
-</section>
-
-<style>
   #teaching-supervision { scroll-margin-top: 5rem; margin-top: 1.8rem; }
   #teaching-supervision h2 { font: 700 1.3rem/1.25 'Courier New', Courier, monospace; color: var(--global-theme-color); }
   #teaching-supervision p { margin: .6rem 0; text-wrap: pretty; }
@@ -112,6 +87,31 @@ Postdoctoral Research Fellow,<br>
 <tr><th scope="row">COMPSCI 367</th><td>Artificial Intelligence</td><td>2026</td></tr>
 </tbody>
 </table>
+</section>
+
+<style>
+  #academic-service { scroll-margin-top: 5rem; }
+  #academic-service .dz-service { align-items: start; column-gap: 1.6rem; }
+  #academic-service dd { margin: 0; }
+  @media (max-width: 640px) {
+    #academic-service dd { margin-bottom: .55rem; }
+  }
+</style>
+
+<section id="academic-service" aria-labelledby="service-heading">
+<h2 id="service-heading" style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Academic Service</h2>
+<dl class="dz-service">
+<dt class="dz-svc-label">Conference Reviewer</dt>
+<dd class="dz-svc-body">NeurIPS, ICLR, AAAI, IJCAI, ACM MM</dd>
+<dt class="dz-svc-label">Journal Reviewer</dt>
+<dd class="dz-svc-body" style="padding-bottom:.35rem;"><em>IEEE Transactions on Information Forensics and Security (TIFS)</em><br><em>Artificial Intelligence Review</em></dd>
+<dt class="dz-svc-label">Organising Committee Member</dt>
+<dd class="dz-svc-body">AAAI 2026 Workshop on AI for Environmental Science (AI4ES)</dd>
+<dt class="dz-svc-label">Session Chair</dt>
+<dd class="dz-svc-body">IJCAI 2025</dd>
+<dt class="dz-svc-label">Doctoral Symposium Chair</dt>
+<dd class="dz-svc-body">AusDM 2023</dd>
+</dl>
 </section>
 
 <style>
