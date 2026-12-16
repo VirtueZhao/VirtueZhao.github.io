@@ -9,9 +9,46 @@
         --global-theme-color: #0076df;
         --global-hover-color: #0076df;
       }
-      html[data-theme="dark"] {
+      html[data-theme='dark'] {
         --global-theme-color: #4c9ff2;
         --global-hover-color: #4c9ff2;
+      }
+      #navbar {
+        padding: 0;
+        opacity: 1;
+      }
+      #navbar .section-links {
+        display: flex;
+        gap: 1.6rem;
+        margin-left: auto;
+      }
+      #navbar .section-links a {
+        display: flex;
+        align-items: center;
+        min-height: 3.5rem;
+        font-weight: 500;
+        color: var(--global-text-color);
+        text-decoration: none;
+      }
+      #navbar .section-links a:is(:hover, :focus-visible, [aria-current]) {
+        color: var(--global-theme-color);
+      }
+      #navbar .section-links a[aria-current] {
+        box-shadow: inset 0 -2px var(--global-theme-color);
+      }
+      @media (max-width: 36rem) {
+        #navbar .navbar-brand {
+          display: none;
+        }
+        #navbar .section-links {
+          width: 100%;
+          justify-content: space-between;
+          gap: 0.5rem;
+          font-size: clamp(0.8125rem, 4vw, 1rem);
+        }
+        #navbar .section-links a {
+          min-height: 3rem;
+        }
       }
       /* Publications: bold the highlighted (self) author; no italic, no underline.
          Match al-folio's own selector specificity so this wins. */
@@ -58,7 +95,7 @@
           margin: 0 0 0.55rem 1.7rem;
         }
       }
-    </style> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">Home <span class="sr-only">(current)</span> </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> Di Zhao </h1> <p class="desc"></p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic-480.webp 480w,/assets/img/prof_pic-800.webp 800w,/assets/img/prof_pic-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/assets/img/prof_pic.jpg?v=ba573f82a801620c8a4ae4e676f8a333" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="prof_pic.jpg" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> <div class="more-info"> <div style="display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-top:.7rem;"> <a href="https://scholar.google.com/citations?user=RmvtaO4AAAAJ" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .7rem;border:1.4px solid var(--global-theme-color);border-radius:2rem;color:var(--global-theme-color);font-size:.78rem;font-weight:500;text-decoration:none;white-space:nowrap;"><i class="ai ai-google-scholar"></i>Scholar</a> <a href="https://github.com/VirtueZhao" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .7rem;border:1.4px solid var(--global-theme-color);border-radius:2rem;color:var(--global-theme-color);font-size:.78rem;font-weight:500;text-decoration:none;white-space:nowrap;"><i class="fa-brands fa-github"></i>GitHub</a> <a href="mailto:di.zhao@auckland.ac.nz" style="display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .7rem;border:1.4px solid var(--global-theme-color);border-radius:2rem;color:var(--global-theme-color);font-size:.78rem;font-weight:500;text-decoration:none;white-space:nowrap;"><i class="fa-solid fa-envelope"></i>Email</a> </div> </div> </div> <div class="clearfix"> <div style="margin:.1rem 0 1.2rem;line-height:1.6;font-size:1.05rem;"> Postdoctoral Research Fellow,<br> <a href="https://www.auckland.ac.nz/en/science/about-the-faculty/school-of-computer-science.html" target="_blank" rel="noopener" style="color:var(--global-theme-color);text-decoration:none;">School of Computer Science,</a><br> <a href="https://www.auckland.ac.nz/" target="_blank" rel="noopener" style="color:var(--global-theme-color);text-decoration:none;">University of Auckland</a> </div> <p style="text-wrap:pretty;">I am a machine learning researcher at the University of Auckland, where I received my PhD in Computer Science in 2026. My research focuses on domain generalisation and continual embodied learning, with a growing interest in asynchronous and real-time decision-making. My work has appeared at leading international conferences, including NeurIPS, ICLR and AAAI. I am also interested in applications of AI in ecology and healthcare. I led the development of the MBIE-funded <a href="https://www.rewildid.auckland.ac.nz/software/" target="_blank" rel="noopener">ReWildID Toolkit</a>, currently being trialled with New Zealand’s Department of Conservation.</p> <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.5rem 0;align-items:start;"> <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);"> <div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Embodied AI</div> <ul style="margin:0;padding-left:1.15rem;"> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Continual Embodied Learning</li> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Real-Time Decision-Making</li> </ul> </div> <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);"> <div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Continual &amp; Transfer Learning</div> <ul style="margin:0;padding-left:1.15rem;"> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Domain Generalisation</li> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Knowledge Retention &amp; Transfer</li> </ul> </div> <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);"> <div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Vision &amp; Multimodal Learning</div> <ul style="margin:0;padding-left:1.15rem;"> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Object Re-Identification</li> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Large Multimodal Models</li> </ul> </div> </div> <style>
+    </style> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light fixed-top" aria-label="Main navigation"> <div class="container"> <div class="section-links"> <a href="#research">Research</a> <a href="#teaching-supervision">Teaching</a> <a href="#academic-service">Service</a> <a href="#selected-publications">Publications</a> </div> <button id="light-toggle" type="button" hidden aria-label="Change colour theme"></button> </div> </nav> <progress id="progress" value="0" aria-label="Page progress"></progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> Di Zhao </h1> <p class="desc"></p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic-480.webp 480w,/assets/img/prof_pic-800.webp 800w,/assets/img/prof_pic-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/assets/img/prof_pic.jpg?v=ba573f82a801620c8a4ae4e676f8a333" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="prof_pic.jpg" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> <div class="more-info"> <div style="display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-top:.7rem;"> <a href="https://scholar.google.com/citations?user=RmvtaO4AAAAJ" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .7rem;border:1.4px solid var(--global-theme-color);border-radius:2rem;color:var(--global-theme-color);font-size:.78rem;font-weight:500;text-decoration:none;white-space:nowrap;"><i class="ai ai-google-scholar"></i>Scholar</a> <a href="https://github.com/VirtueZhao" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .7rem;border:1.4px solid var(--global-theme-color);border-radius:2rem;color:var(--global-theme-color);font-size:.78rem;font-weight:500;text-decoration:none;white-space:nowrap;"><i class="fa-brands fa-github"></i>GitHub</a> <a href="mailto:di.zhao@auckland.ac.nz" style="display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .7rem;border:1.4px solid var(--global-theme-color);border-radius:2rem;color:var(--global-theme-color);font-size:.78rem;font-weight:500;text-decoration:none;white-space:nowrap;"><i class="fa-solid fa-envelope"></i>Email</a> </div> </div> </div> <div class="clearfix"> <div style="margin:.1rem 0 1.2rem;line-height:1.6;font-size:1.05rem;"> Postdoctoral Research Fellow,<br> <a href="https://www.auckland.ac.nz/en/science/about-the-faculty/school-of-computer-science.html" target="_blank" rel="noopener" style="color:var(--global-theme-color);text-decoration:none;">School of Computer Science,</a><br> <a href="https://www.auckland.ac.nz/" target="_blank" rel="noopener" style="color:var(--global-theme-color);text-decoration:none;">University of Auckland</a> </div> <p style="text-wrap:pretty;">I am a machine learning researcher at the University of Auckland, where I received my PhD in Computer Science in 2026. My research focuses on domain generalisation and continual embodied learning, with a growing interest in asynchronous and real-time decision-making. My work has appeared at leading international conferences, including NeurIPS, ICLR and AAAI. I am also interested in applications of AI in ecology and healthcare. I led the development of the MBIE-funded <a href="https://www.rewildid.auckland.ac.nz/software/" target="_blank" rel="noopener">ReWildID Toolkit</a>, currently being trialled with New Zealand’s Department of Conservation.</p> <div id="research" role="region" aria-label="Research interests" style="scroll-margin-top:5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.5rem 0;align-items:start;"> <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);"> <div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Embodied AI</div> <ul style="margin:0;padding-left:1.15rem;"> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Continual Embodied Learning</li> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Real-Time Decision-Making</li> </ul> </div> <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);"> <div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Continual &amp; Transfer Learning</div> <ul style="margin:0;padding-left:1.15rem;"> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Domain Generalisation</li> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Knowledge Retention &amp; Transfer</li> </ul> </div> <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);"> <div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Vision &amp; Multimodal Learning</div> <ul style="margin:0;padding-left:1.15rem;"> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Object Re-Identification</li> <li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Large Multimodal Models</li> </ul> </div> </div> <style>
   #academic-service { scroll-margin-top: 5rem; }
   #academic-service .dz-service { align-items: start; column-gap: 1.6rem; }
   #academic-service dd { margin: 0; }
@@ -103,4 +140,27 @@
   };
 </script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" crossorigin="anonymous"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
     addBackToTop();
-  </script> </body> </html>
+  </script> <script>
+        (() => {
+          const nav = document.getElementById('navbar');
+          const links = Array.from(nav.querySelectorAll('.section-links a'));
+          /* Track document order even when the menu lists Teaching before Service. */
+          const sections = Array.from(document.querySelectorAll(links.map((link) => link.hash).join(','))).reverse();
+          let active;
+          function updateSection() {
+            const atEnd = Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight;
+            const line = nav.offsetHeight + 40;
+            const section = sections.find((item) => atEnd || item.getBoundingClientRect().top <= line) || sections.at(-1);
+            if (active === section) return;
+            active = section;
+            for (const link of links) {
+              if (link.hash === '#' + section.id) link.setAttribute('aria-current', 'location');
+              else link.removeAttribute('aria-current');
+            }
+          }
+          window.addEventListener('scroll', updateSection, { passive: true });
+          window.addEventListener('resize', updateSection);
+          window.addEventListener('pageshow', updateSection);
+          updateSection();
+        })();
+      </script> </body> </html>

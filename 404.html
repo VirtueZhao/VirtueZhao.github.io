@@ -9,9 +9,46 @@
         --global-theme-color: #0076df;
         --global-hover-color: #0076df;
       }
-      html[data-theme="dark"] {
+      html[data-theme='dark'] {
         --global-theme-color: #4c9ff2;
         --global-hover-color: #4c9ff2;
+      }
+      #navbar {
+        padding: 0;
+        opacity: 1;
+      }
+      #navbar .section-links {
+        display: flex;
+        gap: 1.6rem;
+        margin-left: auto;
+      }
+      #navbar .section-links a {
+        display: flex;
+        align-items: center;
+        min-height: 3.5rem;
+        font-weight: 500;
+        color: var(--global-text-color);
+        text-decoration: none;
+      }
+      #navbar .section-links a:is(:hover, :focus-visible, [aria-current]) {
+        color: var(--global-theme-color);
+      }
+      #navbar .section-links a[aria-current] {
+        box-shadow: inset 0 -2px var(--global-theme-color);
+      }
+      @media (max-width: 36rem) {
+        #navbar .navbar-brand {
+          display: none;
+        }
+        #navbar .section-links {
+          width: 100%;
+          justify-content: space-between;
+          gap: 0.5rem;
+          font-size: clamp(0.8125rem, 4vw, 1rem);
+        }
+        #navbar .section-links a {
+          min-height: 3rem;
+        }
       }
       /* Publications: bold the highlighted (self) author; no italic, no underline.
          Match al-folio's own selector specificity so this wins. */
@@ -58,7 +95,7 @@
           margin: 0 0 0.55rem 1.7rem;
         }
       }
-    </style> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Di Zhao </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Page not found</h1> <p class="post-description">Looks like there has been a mistake. Nothing exists here.</p> </header> <article> <p>You will be redirected to the main page within 3 seconds. If not redirected, please go back to the <a href="https://virtuezhao.github.io">home page</a>.</p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Di Zhao. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+    </style> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light fixed-top" aria-label="Main navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/">Di Zhao</a> <div class="section-links"> <a href="/#research">Research</a> <a href="/#teaching-supervision">Teaching</a> <a href="/#academic-service">Service</a> <a href="/#selected-publications">Publications</a> </div> <button id="light-toggle" type="button" hidden aria-label="Change colour theme"></button> </div> </nav> <progress id="progress" value="0" aria-label="Page progress"></progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Page not found</h1> <p class="post-description">Looks like there has been a mistake. Nothing exists here.</p> </header> <article> <p>You will be redirected to the main page within 3 seconds. If not redirected, please go back to the <a href="https://virtuezhao.github.io">home page</a>.</p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Di Zhao. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
