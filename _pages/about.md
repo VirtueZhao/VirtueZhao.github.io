@@ -101,7 +101,7 @@ Postdoctoral Research Fellow,<br>
 
 <section id="teaching-supervision" aria-labelledby="teaching-heading">
 <h2 id="teaching-heading">Teaching &amp; Supervision</h2>
-<p>At the University of Auckland, I have designed and delivered lectures for one undergraduate and two postgraduate courses.</p>
+<p>At the University of Auckland, I teach deep learning, co-supervise master’s students and advise PhD students.</p>
 <table aria-label="Courses taught at the University of Auckland">
 <thead>
 <tr><th scope="col">Course</th><th scope="col">Title</th><th scope="col">Year</th></tr>
@@ -112,7 +112,6 @@ Postdoctoral Research Fellow,<br>
 <tr><th scope="row">COMPSCI 367</th><td>Artificial Intelligence</td><td>2026</td></tr>
 </tbody>
 </table>
-<p>I co-supervise two master’s students and advise three PhD students. All three of my former master’s advisees have published as first authors and gone on to pursue PhDs.</p>
 </section>
 
 <style>
