@@ -41,18 +41,18 @@ Postdoctoral Research Fellow,<br>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.5rem 0;align-items:start;">
 
 <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);">
-<div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Embodied Agent</div>
-<ul style="margin:0;padding-left:1.15rem;"><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Vision-Language-Action Models</li><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">World Models</li></ul>
+<div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Embodied AI</div>
+<ul style="margin:0;padding-left:1.15rem;"><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Continual Embodied Learning</li><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Real-Time Decision-Making</li></ul>
 </div>
 
 <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);">
-<div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Continual Learning</div>
-<ul style="margin:0;padding-left:1.15rem;"><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Continual Learning MLLMs</li><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Self-Evolving Agents</li></ul>
+<div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Continual &amp; Transfer Learning</div>
+<ul style="margin:0;padding-left:1.15rem;"><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Domain Generalisation</li><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Knowledge Retention &amp; Transfer</li></ul>
 </div>
 
 <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);">
-<div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Transfer Learning</div>
-<ul style="margin:0;padding-left:1.15rem;"><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Domain Generalization</li><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Bridging Simulation to Reality</li></ul>
+<div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Vision &amp; Multimodal Learning</div>
+<ul style="margin:0;padding-left:1.15rem;"><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Object Re-Identification</li><li style="font-size:.86rem;color:var(--global-theme-color);margin:.18rem 0;">Large Multimodal Models</li></ul>
 </div>
 
 </div>
