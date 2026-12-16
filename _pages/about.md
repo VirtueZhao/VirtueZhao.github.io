@@ -82,12 +82,38 @@ Postdoctoral Research Fellow,<br>
 </dl>
 </section>
 
-<h2 style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Teaching</h2>
+<style>
+  #teaching-supervision { scroll-margin-top: 5rem; margin-top: 1.8rem; }
+  #teaching-supervision h2 { font: 700 1.3rem/1.25 'Courier New', Courier, monospace; color: var(--global-theme-color); }
+  #teaching-supervision p { margin: .6rem 0; text-wrap: pretty; }
+  #teaching-supervision table { width: 100%; margin: .6rem 0 .85rem; border-collapse: collapse; }
+  #teaching-supervision :is(th, td) { padding: .42rem 0; border-bottom: 1px solid var(--global-divider-color); text-align: left; }
+  #teaching-supervision th:first-child { width: 10rem; }
+  #teaching-supervision :is(th, td):last-child { text-align: right; white-space: nowrap; }
+  @media (max-width: 640px) {
+    #teaching-supervision thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    #teaching-supervision :is(table, tbody) { display: block; }
+    #teaching-supervision tr { display: grid; grid-template-columns: 1fr auto; padding: .5rem 0; border-bottom: 1px solid var(--global-divider-color); }
+    #teaching-supervision :is(th, td) { padding: 0; border: 0; }
+    #teaching-supervision td:first-of-type { grid-area: 2 / 1 / 3 / -1; }
+  }
+</style>
 
-<ul style="margin:.5rem 0;padding-left:1.2rem;">
-<li style="margin:.15rem 0;">COMPSCI 764 &mdash; Deep Learning (2025, 2026)</li>
-<li style="margin:.15rem 0;">COMPSCI 761 &mdash; Advanced Topics in Artificial Intelligence (2026)</li>
-</ul>
+<section id="teaching-supervision" aria-labelledby="teaching-heading">
+<h2 id="teaching-heading">Teaching &amp; Supervision</h2>
+<p>At the University of Auckland, I have designed and delivered lectures for one undergraduate and two postgraduate courses.</p>
+<table aria-label="Courses taught at the University of Auckland">
+<thead>
+<tr><th scope="col">Course</th><th scope="col">Title</th><th scope="col">Year</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">COMPSCI 764</th><td>Deep Learning</td><td>2025, 2026</td></tr>
+<tr><th scope="row">COMPSCI 761</th><td>Advanced Topics in Artificial Intelligence</td><td>2026</td></tr>
+<tr><th scope="row">COMPSCI 367</th><td>Artificial Intelligence</td><td>2026</td></tr>
+</tbody>
+</table>
+<p>I co-supervise two master’s students and advise three PhD students. All three of my former master’s advisees have published as first authors and gone on to pursue PhDs.</p>
+</section>
 
 <style>
   #selected-publications { scroll-margin-top: 5rem; margin-top: 1.8rem; }
