@@ -20,7 +20,7 @@ overrides:
     gem_version: 1.0.11
     upstream_path: _layouts/default.liquid
     upstream_sha256: 4b713c35f7383692b99f4f1086123acbc3cb247e775a4cebe39985b5302fb9b2
-    local_sha256: ce01339784a0391cc6b3078eb215cb935b2f3140b61e05849f65f3a0833493f6
+    local_sha256: 130062554d36902e2f589f296b8376e7583c963b9cc5db94163dafb3d9c0bfd3
     acknowledged_at: "2026-12-17"
   _sass/_navbar.scss:
     owner: al_folio_core

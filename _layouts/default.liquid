@@ -15,7 +15,7 @@
     {% include head.liquid %}
     {% comment %}
       Local override of al_folio_core's _layouts/default.liquid (v1.0.11).
-      Site-specific section navigation and styles for the academic homepage.
+      Site-specific navigation, footer and styles for the academic homepage.
       Re-sync with the gem if you upgrade it.
     {% endcomment %}
     <style>
@@ -26,6 +26,24 @@
       html[data-theme='dark'] {
         --global-theme-color: #4c9ff2;
         --global-hover-color: #4c9ff2;
+      }
+      /* The theme reserves space for a fixed footer. */
+      body {
+        padding-bottom: 0;
+      }
+      .site-footer {
+        margin-top: 1.5rem;
+      }
+      .site-footer p {
+        margin: 0;
+        padding: 1.875rem 0;
+        border-top: 1px solid var(--global-divider-color);
+        color: #6b7280;
+        font-size: 0.8125rem;
+        text-align: center;
+      }
+      html[data-theme='dark'] .site-footer p {
+        color: #adb5bd;
       }
       #navbar {
         padding: 0;
@@ -122,7 +140,7 @@
   </head>
 
   <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
+  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %}">
     <!-- Header -->
     <header>
       <nav id="navbar" class="navbar navbar-light{% if site.navbar_fixed %} fixed-top{% endif %}" aria-label="Main navigation">
@@ -190,7 +208,12 @@
     </div>
 
     <!-- Footer -->
-    {% include footer.liquid %}
+    <footer class="container site-footer">
+      <p>
+        &copy; {{ site.time | date: '%Y' }}
+        {{ site.title | escape }}
+      </p>
+    </footer>
 
     <!-- JavaScripts -->
     {% include scripts.liquid %}
