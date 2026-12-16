@@ -57,20 +57,30 @@ Postdoctoral Research Fellow,<br>
 
 </div>
 
-<h2 style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Service</h2>
+<style>
+  #academic-service { scroll-margin-top: 5rem; }
+  #academic-service .dz-service { align-items: start; column-gap: 1.6rem; }
+  #academic-service dd { margin: 0; }
+  @media (max-width: 640px) {
+    #academic-service dd { margin-bottom: .55rem; }
+  }
+</style>
 
-<div class="dz-service">
-<div class="dz-svc-label">Doctoral Symposium Chair</div>
-<div class="dz-svc-body">Australasian Data Science and Machine Learning Conference (AusDM 2023)</div>
-<div class="dz-svc-label">Organizing Committee</div>
-<div class="dz-svc-body">Workshop on AI for Environmental Science (AI4ES), AAAI 2026</div>
-<div class="dz-svc-label">Session Chair</div>
-<div class="dz-svc-body">IJCAI 2025</div>
-<div class="dz-svc-label">Conference Reviewer / PC Member</div>
-<div class="dz-svc-body">NeurIPS, ICLR, AAAI, IJCAI, ACM MM</div>
-<div class="dz-svc-label">Journal Reviewer</div>
-<div class="dz-svc-body">IEEE Transactions on Information Forensics and Security (TIFS); Artificial Intelligence Review</div>
-</div>
+<section id="academic-service" aria-labelledby="service-heading">
+<h2 id="service-heading" style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Academic Service</h2>
+<dl class="dz-service">
+<dt class="dz-svc-label">Conference Reviewer</dt>
+<dd class="dz-svc-body">NeurIPS, ICLR, AAAI, IJCAI, ACM MM</dd>
+<dt class="dz-svc-label">Journal Reviewer</dt>
+<dd class="dz-svc-body" style="padding-bottom:.35rem;"><em>IEEE Transactions on Information Forensics and Security (TIFS)</em><br><em>Artificial Intelligence Review</em></dd>
+<dt class="dz-svc-label">Organising Committee Member</dt>
+<dd class="dz-svc-body">AAAI 2026 Workshop on AI for Environmental Science (AI4ES)</dd>
+<dt class="dz-svc-label">Session Chair</dt>
+<dd class="dz-svc-body">IJCAI 2025</dd>
+<dt class="dz-svc-label">Doctoral Symposium Chair</dt>
+<dd class="dz-svc-body">AusDM 2023</dd>
+</dl>
+</section>
 
 <h2 style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Invited Talks</h2>
 
