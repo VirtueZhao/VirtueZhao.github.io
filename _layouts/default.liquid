@@ -15,9 +15,7 @@
     {% include head.liquid %}
     {% comment %}
       Local override of al_folio_core's _layouts/default.liquid (v1.0.11).
-      Only change vs upstream: the <style> block below, injected after
-      head.liquid (so it wins over main.css) to recolor the theme site-wide.
-      SCSS/PurgeCSS could not reliably carry this override, so it lives here.
+      Site-specific section navigation and styles for the academic homepage.
       Re-sync with the gem if you upgrade it.
     {% endcomment %}
     <style>
@@ -25,9 +23,46 @@
         --global-theme-color: #0076df;
         --global-hover-color: #0076df;
       }
-      html[data-theme="dark"] {
+      html[data-theme='dark'] {
         --global-theme-color: #4c9ff2;
         --global-hover-color: #4c9ff2;
+      }
+      #navbar {
+        padding: 0;
+        opacity: 1;
+      }
+      #navbar .section-links {
+        display: flex;
+        gap: 1.6rem;
+        margin-left: auto;
+      }
+      #navbar .section-links a {
+        display: flex;
+        align-items: center;
+        min-height: 3.5rem;
+        font-weight: 500;
+        color: var(--global-text-color);
+        text-decoration: none;
+      }
+      #navbar .section-links a:is(:hover, :focus-visible, [aria-current]) {
+        color: var(--global-theme-color);
+      }
+      #navbar .section-links a[aria-current] {
+        box-shadow: inset 0 -2px var(--global-theme-color);
+      }
+      @media (max-width: 36rem) {
+        #navbar .navbar-brand {
+          display: none;
+        }
+        #navbar .section-links {
+          width: 100%;
+          justify-content: space-between;
+          gap: 0.5rem;
+          font-size: clamp(0.8125rem, 4vw, 1rem);
+        }
+        #navbar .section-links a {
+          min-height: 3rem;
+        }
       }
       /* Publications: bold the highlighted (self) author; no italic, no underline.
          Match al-folio's own selector specificity so this wins. */
@@ -80,7 +115,29 @@
   <!-- Body -->
   <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
     <!-- Header -->
-    {% include header.liquid %}
+    <header>
+      <nav id="navbar" class="navbar navbar-light{% if site.navbar_fixed %} fixed-top{% endif %}" aria-label="Main navigation">
+        <div class="container">
+          {% if page.url != '/' %}
+            {% assign home_url = '/' | relative_url %}
+            <a class="navbar-brand title font-weight-lighter" href="{{ home_url }}">{{ site.title }}</a>
+          {% endif %}
+          <div class="section-links">
+            <a href="{{ home_url }}#research">Research</a>
+            <a href="{{ home_url }}#teaching-supervision">Teaching</a>
+            <a href="{{ home_url }}#academic-service">Service</a>
+            <a href="{{ home_url }}#selected-publications">Publications</a>
+          </div>
+          {% if site.enable_darkmode %}
+            {% comment %}The theme initialiser binds this button even when the switch is hidden.{% endcomment %}
+            <button id="light-toggle" type="button" hidden aria-label="Change colour theme"></button>
+          {% endif %}
+        </div>
+      </nav>
+      {% if site.enable_progressbar %}
+        <progress id="progress" value="0" aria-label="Page progress"></progress>
+      {% endif %}
+    </header>
 
     <!-- Content -->
     <div class="container mt-5" role="main">
@@ -128,5 +185,31 @@
 
     <!-- JavaScripts -->
     {% include scripts.liquid %}
+    {% if page.url == '/' %}
+      <script>
+        (() => {
+          const nav = document.getElementById('navbar');
+          const links = Array.from(nav.querySelectorAll('.section-links a'));
+          /* Track document order even when the menu lists Teaching before Service. */
+          const sections = Array.from(document.querySelectorAll(links.map((link) => link.hash).join(','))).reverse();
+          let active;
+          function updateSection() {
+            const atEnd = Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight;
+            const line = nav.offsetHeight + 40;
+            const section = sections.find((item) => atEnd || item.getBoundingClientRect().top <= line) || sections.at(-1);
+            if (active === section) return;
+            active = section;
+            for (const link of links) {
+              if (link.hash === '#' + section.id) link.setAttribute('aria-current', 'location');
+              else link.removeAttribute('aria-current');
+            }
+          }
+          window.addEventListener('scroll', updateSection, { passive: true });
+          window.addEventListener('resize', updateSection);
+          window.addEventListener('pageshow', updateSection);
+          updateSection();
+        })();
+      </script>
+    {% endif %}
   </body>
 </html>

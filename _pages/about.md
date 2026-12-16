@@ -38,7 +38,7 @@ Postdoctoral Research Fellow,<br>
 
 <p style="text-wrap:pretty;">I am a machine learning researcher at the University of Auckland, where I received my PhD in Computer Science in 2026. My research focuses on domain generalisation and continual embodied learning, with a growing interest in asynchronous and real-time decision-making. My work has appeared at leading international conferences, including NeurIPS, ICLR and AAAI. I am also interested in applications of AI in ecology and healthcare. I led the development of the MBIE-funded <a href="https://www.rewildid.auckland.ac.nz/software/" target="_blank" rel="noopener">ReWildID Toolkit</a>, currently being trialled with New Zealand’s Department of Conservation.</p>
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.5rem 0;align-items:start;">
+<div id="research" role="region" aria-label="Research interests" style="scroll-margin-top:5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.5rem 0;align-items:start;">
 
 <div style="border:1px solid var(--global-divider-color);border-radius:.8rem;padding:1rem 1.15rem;background:var(--global-card-bg-color);">
 <div style="font-weight:700;font-size:1.02rem;color:var(--global-text-color);margin-bottom:.5rem;">Embodied AI</div>
