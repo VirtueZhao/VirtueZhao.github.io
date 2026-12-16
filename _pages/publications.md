@@ -13,7 +13,7 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
-<p style="font-size:.85rem;color:var(--global-text-color);opacity:.72;margin:.25rem 0 1rem;"><sup>&dagger;</sup> Corresponding author</p>
+<p style="font-size:.85rem;color:var(--global-text-color);opacity:.8;margin:.25rem 0 1rem;"><sup>*</sup> Equal contribution &emsp; <sup>&dagger;</sup> Corresponding author</p>
 
 <div class="publications">
 

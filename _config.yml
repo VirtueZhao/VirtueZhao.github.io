@@ -364,6 +364,9 @@ scholar:
   query: "@*"
   group_by: year
   group_order: descending
+  # Keep the conference year even when authors were notified in the previous year.
+  sort_by: [year, decisiondate, title]
+  order: [descending, descending, ascending]
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid
@@ -387,6 +390,7 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    decisiondate,
     dimensions,
     eprint,
     google_scholar_id,

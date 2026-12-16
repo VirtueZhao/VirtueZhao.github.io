@@ -85,8 +85,34 @@ Postdoctoral Research Fellow,<br>
 <li style="margin:.15rem 0;">COMPSCI 761 &mdash; Advanced Topics in Artificial Intelligence (2026)</li>
 </ul>
 
-<h2 style="font-size: 1.3rem; font-family: 'Courier New', Courier, monospace; font-weight: 700; color: var(--global-theme-color); margin-top: 1.8rem;">Selected Publications</h2>
+<style>
+  #selected-publications { scroll-margin-top: 5rem; margin-top: 1.8rem; }
+  #selected-publications .pub-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; }
+  #selected-publications .pub-heading h2 { margin: 0; font: 700 1.3rem/1.25 'Courier New', Courier, monospace; color: var(--global-theme-color); }
+  #selected-publications .pub-heading a { font-size: .9rem; }
+  #selected-publications .pub-key { display: flex; gap: .2rem 1rem; flex-wrap: wrap; font-size: .85rem; opacity: .8; margin: .5rem 0 0; }
+  #selected-publications h2.bibliography { display: flex; align-items: center; gap: .9rem; border: 0; padding: 0; margin: 1.35rem 0 .9rem; font-size: 1.08rem; font-weight: 700; color: var(--global-text-color); }
+  #selected-publications h2.bibliography::after { content: ''; flex: 1; border-top: 1px solid var(--global-divider-color); }
+  #selected-publications .row { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: .25rem 1.15rem; align-items: baseline; margin: 0; }
+  #selected-publications .row > div { padding: 0; max-width: none; margin: 0; }
+  #selected-publications .abbr abbr { padding: .3rem .4rem; font-size: .79rem; margin: 0; }
+  #selected-publications .title { line-height: 1.4; }
+  #selected-publications .author { font-size: .92rem; margin-top: .15rem; }
+  #selected-publications .links a.btn { color: var(--global-theme-color); font-size: .83rem; font-weight: 500; text-transform: none; margin: 0 .9rem 0 0; padding: 0; border: 0; }
+  #selected-publications .links a.btn:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    #selected-publications .row { grid-template-columns: minmax(0, 1fr); }
+    #selected-publications .abbr { width: fit-content; }
+  }
+</style>
 
-<p style="font-size:.85rem;color:var(--global-text-color);opacity:.72;margin:.25rem 0 1rem;"><sup>&dagger;</sup> Corresponding author</p>
+<div class="publications" id="selected-publications">
+<div class="pub-heading">
+<h2>Selected Publications</h2>
+<a href="https://scholar.google.com/citations?user=RmvtaO4AAAAJ" target="_blank" rel="noopener">Full list on Google Scholar</a>
+</div>
+<p class="pub-key"><span><sup>*</sup> Equal contribution</span><span><sup>&dagger;</sup> Corresponding author</span></p>
 
-{% include selected_papers.liquid %}
+{% bibliography -q @*[selected=true] %}
+
+</div>
