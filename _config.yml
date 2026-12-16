@@ -233,6 +233,10 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - _pages/cv.md
+  - _pages/teaching.md
+  - _teachings/data-science-fundamentals.md
+  - _teachings/introduction-to-machine-learning.md
   - purgecss.config.js
   - README.md
   - readme_preview/
