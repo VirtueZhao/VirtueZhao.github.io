@@ -98,8 +98,6 @@ Postdoctoral Research Fellow,<br>
   #selected-publications .abbr abbr { padding: .3rem .4rem; font-size: .79rem; margin: 0; }
   #selected-publications .title { line-height: 1.4; }
   #selected-publications .author { font-size: .92rem; margin-top: .15rem; }
-  #selected-publications .links a.btn { color: var(--global-theme-color); font-size: .83rem; font-weight: 500; text-transform: none; margin: 0 .9rem 0 0; padding: 0; border: 0; }
-  #selected-publications .links a.btn:hover { text-decoration: underline; }
   @media (max-width: 640px) {
     #selected-publications .row { grid-template-columns: minmax(0, 1fr); }
     #selected-publications .abbr { width: fit-content; }
