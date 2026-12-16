@@ -64,6 +64,15 @@
           min-height: 3rem;
         }
       }
+      .publications .title > a {
+        color: var(--global-text-color);
+        text-decoration: none;
+      }
+      .publications .title > a:is(:hover, :focus-visible) {
+        color: var(--global-theme-color);
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
       /* Publications: bold the highlighted (self) author; no italic, no underline.
          Match al-folio's own selector specificity so this wins. */
       .publications ol.bibliography li .author > em {

@@ -13,14 +13,14 @@ overrides:
     gem_version: 1.0.11
     upstream_path: _layouts/bib.liquid
     upstream_sha256: 430311d9b94adf6fb1c2fab7609f6e726efc98e2b50e7b1c4cde0ad654c04506
-    local_sha256: e78e611880e9cd0601eaa8b2e22236501b8f0f1cae684cdee5a7c628259c0820
-    acknowledged_at: "2026-12-16"
+    local_sha256: a9c574605aa0bf5ab38ff3fc92911a86669a051d05dcbb05ce6d7d835e8fb817
+    acknowledged_at: "2026-12-17"
   _layouts/default.liquid:
     owner: al_folio_core
     gem_version: 1.0.11
     upstream_path: _layouts/default.liquid
     upstream_sha256: 4b713c35f7383692b99f4f1086123acbc3cb247e775a4cebe39985b5302fb9b2
-    local_sha256: d30424b5db0b83d4eb7a081fa8719813553bb457284337583a940576cb10014e
+    local_sha256: ce01339784a0391cc6b3078eb215cb935b2f3140b61e05849f65f3a0833493f6
     acknowledged_at: "2026-12-17"
   _sass/_navbar.scss:
     owner: al_folio_core
