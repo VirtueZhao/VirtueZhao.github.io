@@ -84,6 +84,10 @@ jobs:
           cache: "npm"
       - name: Install JS deps 📦
         run: npm ci
+      - name: Verify site styles and reviewed theme overrides
+        run: |
+          npm run lint:style-contract
+          bundle exec al-folio upgrade overrides audit --fail-on-stale
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
         with:

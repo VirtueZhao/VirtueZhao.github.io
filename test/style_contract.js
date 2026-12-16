@@ -1,5 +1,7 @@
+const { createHash } = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
+const { parse } = require("yaml");
 
 const root = process.cwd();
 
@@ -61,7 +63,34 @@ if (/gem 'al_math',\s*:git =>/.test(gemfile)) {
   failures.push("`Gemfile` must not use git-branch pin for `al_math`; use released gem version.");
 }
 
-for (const forbiddenPath of ["_includes", "_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
+// A customised site can keep overrides reviewed by `al-folio upgrade overrides accept`.
+// Verify the actual files as well as the manifest so new overrides cannot slip in.
+const manifest = ".al-folio-overrides.yml";
+const review = exists(manifest) ? parse(read(manifest)) : null;
+const overrides = review?.version === 1 ? review.overrides || {} : {};
+const coreVersion = read("Gemfile.lock").match(/^    al_folio_core \(([^)]+)\)$/m)?.[1];
+for (const dir of ["_layouts", "_sass"]) {
+  if (!exists(dir)) continue;
+  for (const name of fs.readdirSync(dir, { recursive: true })) {
+    const file = path.join(dir, name).split(path.sep).join("/");
+    const stat = fs.lstatSync(file);
+    if (stat.isDirectory()) continue;
+    const entry = overrides[file];
+    if (
+      !stat.isFile() ||
+      entry?.owner !== "al_folio_core" ||
+      entry.upstream_path !== file ||
+      !coreVersion ||
+      entry.gem_version !== coreVersion ||
+      !/^[a-f0-9]{64}$/.test(entry.upstream_sha256) ||
+      entry.local_sha256 !== createHash("sha256").update(fs.readFileSync(file)).digest("hex")
+    ) {
+      failures.push(`Unreviewed or changed theme override: ${file}. Run \`bundle exec al-folio upgrade overrides audit\` and review the diff.`);
+    }
+  }
+}
+
+for (const forbiddenPath of ["_includes", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
   if (exists(forbiddenPath)) {
     failures.push(`Starter must not own core component path \`${forbiddenPath}\`; move ownership to the corresponding gem.`);
   }
